@@ -18,11 +18,23 @@
 
 A practical introduction to AI engineering, covering prompt design, context engineering, retrieval, tool calling, security, evaluation, and real-world applications. Chapter 12 discusses EL.ai, a bilingual AI application project.
 
-## Read the book
+## December 2026 academic revision
+
+The revised publication-layout PDF contains 83 pages, 12 chapters and 46 references. It includes improved academic diagrams, a UML use-case diagram for EL.ai users, corrected tables and a detailed interactive contents section.
+
+**Publication status:** PDF upload to this repository and Zenodo version publication are pending. The online Markdown edition and companion files below remain the earlier edition until their corresponding revised files are published.
+
+Final PDF filename: `ELs_Prompt_Engineering_Publication_Layout.pdf`
+
+SHA-256: `60883440ec98ba7cf3b6e6eaa99b5c00ec88a86e5c8b35620ec2b26b163c10c9`
+
+The new live two-model experiment and external similarity screening remain outstanding; this layout revision is not a claim of independent academic validation.
+
+## Read the book (earlier edition)
 
 [Read the complete first edition online](BOOK.md) · [Visit the author’s AI project, EL.ai](https://elsai.space/)
 
-The original PDF edition is prepared separately for upload.
+The revised PDF is prepared separately for upload.
 
 ## Contents
 
