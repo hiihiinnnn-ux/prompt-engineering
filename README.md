@@ -18,20 +18,22 @@
 
 A practical introduction to AI engineering, covering prompt design, context engineering, retrieval, tool calling, security, evaluation, and real-world applications. Chapter 12 discusses EL.ai, a bilingual AI application project.
 
-## Academic Evaluation Edition — December 2026
+## Final Field Evaluation Edition — December 2026
 
 **Author:** Ali Raed  
 **Supervisor:** Yasser Saad Al-Khazraji, Instructor, Department of Software, University of Babylon.
 
-The latest corrected PDF contains **85 pages, 12 chapters and 49 references**. It includes IEEE-style figure and table captions, the EL.ai case study, author-reported positive feedback from 23 users, a ten-item product questionnaire, and a prospective evaluation protocol covering SUS, UEQ and CSAT. A separate 50-response synthetic worked example demonstrates the analysis; it is not empirical user feedback. The original 46 reference numbers are preserved.
+The latest reviewed PDF contains **85 pages, 12 chapters and 49 references**. It includes the EL.ai engineering case study, an updated field evaluation, academic figures and tables, a ten-item product questionnaire and companion laboratories.
 
-**Publication status:** The new PDF is ready for upload; this README update does not publish the PDF on GitHub or Zenodo. The online Markdown edition and repository examples remain the earlier edition.
+The field evaluation reports at least 92 website visits, questionnaire distribution to 50 individuals, positive overall impressions from 23 feedback providers, and a reported age range of 20–35 years. Response speed and perceived accuracy are qualitative findings. The earlier simulated example has been removed. Standardized SUS, UEQ and scale-based CSAT scores were not calculated because the underlying response distributions were unavailable.
 
-PDF filename: `ELs_Prompt_Engineering_2026_Evaluation_Edition.pdf`
+**Publication status:** The reviewed PDF is prepared for publication; this README update does not upload the PDF to GitHub or Zenodo. The online Markdown edition and repository examples remain the earlier edition.
 
-SHA-256: `fa062b401419304d84deda9f26628fe4887362c8ee7064f39c8f702a6ec4d83c`
+PDF filename: `ELs_Prompt_Engineering_2026_Field_Results_Reviewed.pdf`
 
-The independent two-model experiment, actual 50-user survey and external similarity screening remain outstanding; this edition is not a claim of independent academic validation or IEEE endorsement.
+SHA-256: `97cb7c24af0214f1a7ce73bc5f887154b7f9a5cccfa5cddb44408eb80f301379`
+
+The new independent two-model experiment and external similarity screening remain outstanding; publication does not imply independent academic validation or IEEE endorsement.
 
 ## Read the book (earlier edition)
 
