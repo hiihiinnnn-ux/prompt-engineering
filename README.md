@@ -8,9 +8,9 @@
 
 **Ali Raed · First Edition · 2026**
 
-`96 pages` &nbsp; `12 chapters` &nbsp; `English` &nbsp; `AI Engineering`
+`82 pages (final PDF)` &nbsp; `12 chapters` &nbsp; `English` &nbsp; `AI Engineering`
 
-[**Read the book**](BOOK.md) · [**Explore the chapters**](#contents) · [**EL.ai**](https://elsai.space/)
+[**Read the earlier online edition**](BOOK.md) · [**Explore the chapters**](#contents) · [**EL.ai**](https://elsai.space/)
 
 </div>
 
@@ -18,23 +18,26 @@
 
 A practical introduction to AI engineering, covering prompt design, context engineering, retrieval, tool calling, security, evaluation, and real-world applications. Chapter 12 discusses EL.ai, a bilingual AI application project.
 
-## December 2026 academic revision
+## Final Academic Edition — December 2026
 
-The revised publication-layout PDF contains 83 pages, 12 chapters and 46 references. It includes improved academic diagrams, a UML use-case diagram for EL.ai users, corrected tables and a detailed interactive contents section.
+**Author:** Ali Raed  
+**Academic supervisor:** Yasser Saad Al-Khazraji, Instructor, Department of Software, University of Babylon.
 
-**Publication status:** PDF upload to this repository and Zenodo version publication are pending. The online Markdown edition and companion files below remain the earlier edition until their corresponding revised files are published.
+The final corrected PDF contains **82 pages, 12 chapters and 46 references**. It includes sequential IEEE-style citations, academic diagrams and tables, the EL.ai case study and author-reported feedback from 23 users, a conclusion and future work, and companion laboratories embedded in the PDF.
 
-Final PDF filename: `ELs_Prompt_Engineering_Publication_Layout.pdf`
+**Publication status:** The corrected PDF is ready for upload; GitHub and Zenodo PDF publication have not yet been completed. The online Markdown edition and repository examples remain the earlier edition.
 
-SHA-256: `60883440ec98ba7cf3b6e6eaa99b5c00ec88a86e5c8b35620ec2b26b163c10c9`
+Final PDF filename: `ELs_Prompt_Engineering_Final_2026_Corrected.pdf`
 
-The new live two-model experiment and external similarity screening remain outstanding; this layout revision is not a claim of independent academic validation.
+SHA-256: `82c397c712edde2ef7978579401304de7132bdd581917d1f974b2dc07495803c`
+
+A new independent two-model experiment and external similarity screening remain outstanding; this edition is not a claim of independent academic validation or IEEE endorsement.
 
 ## Read the book (earlier edition)
 
 [Read the complete first edition online](BOOK.md) · [Visit the author’s AI project, EL.ai](https://elsai.space/)
 
-The revised PDF is prepared separately for upload.
+The final corrected PDF is prepared separately for upload.
 
 ## Contents
 
