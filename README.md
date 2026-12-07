@@ -8,7 +8,7 @@
 
 **Ali Raed · First Edition · 2026**
 
-`82 pages (final PDF)` &nbsp; `12 chapters` &nbsp; `English` &nbsp; `AI Engineering`
+`85 pages (latest PDF)` &nbsp; `12 chapters` &nbsp; `English` &nbsp; `AI Engineering`
 
 [**Read the earlier online edition**](BOOK.md) · [**Explore the chapters**](#contents) · [**EL.ai**](https://elsai.space/)
 
@@ -18,20 +18,20 @@
 
 A practical introduction to AI engineering, covering prompt design, context engineering, retrieval, tool calling, security, evaluation, and real-world applications. Chapter 12 discusses EL.ai, a bilingual AI application project.
 
-## Final Academic Edition — December 2026
+## Academic Evaluation Edition — December 2026
 
 **Author:** Ali Raed  
-**Academic supervisor:** Yasser Saad Al-Khazraji, Instructor, Department of Software, University of Babylon.
+**Supervisor:** Yasser Saad Al-Khazraji, Instructor, Department of Software, University of Babylon.
 
-The final corrected PDF contains **82 pages, 12 chapters and 46 references**. It includes sequential IEEE-style citations, academic diagrams and tables, the EL.ai case study and author-reported feedback from 23 users, a conclusion and future work, and companion laboratories embedded in the PDF.
+The latest corrected PDF contains **85 pages, 12 chapters and 49 references**. It includes IEEE-style figure and table captions, the EL.ai case study, author-reported positive feedback from 23 users, a ten-item product questionnaire, and a prospective evaluation protocol covering SUS, UEQ and CSAT. A separate 50-response synthetic worked example demonstrates the analysis; it is not empirical user feedback. The original 46 reference numbers are preserved.
 
-**Publication status:** The corrected PDF is ready for upload; GitHub and Zenodo PDF publication have not yet been completed. The online Markdown edition and repository examples remain the earlier edition.
+**Publication status:** The new PDF is ready for upload; this README update does not publish the PDF on GitHub or Zenodo. The online Markdown edition and repository examples remain the earlier edition.
 
-Final PDF filename: `ELs_Prompt_Engineering_Final_2026_Corrected.pdf`
+PDF filename: `ELs_Prompt_Engineering_2026_Evaluation_Edition.pdf`
 
-SHA-256: `82c397c712edde2ef7978579401304de7132bdd581917d1f974b2dc07495803c`
+SHA-256: `fa062b401419304d84deda9f26628fe4887362c8ee7064f39c8f702a6ec4d83c`
 
-A new independent two-model experiment and external similarity screening remain outstanding; this edition is not a claim of independent academic validation or IEEE endorsement.
+The independent two-model experiment, actual 50-user survey and external similarity screening remain outstanding; this edition is not a claim of independent academic validation or IEEE endorsement.
 
 ## Read the book (earlier edition)
 
